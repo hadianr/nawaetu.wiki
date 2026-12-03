@@ -1,21 +1,40 @@
+<p align="center"><img src="https://raw.githubusercontent.com/hadianr/nawaetu/main/public/brand/mark.svg" width="80" alt="Nawaetu logo"></p>
+
 # Nawaetu Wiki
 
-**Nawaetu** is a free, ad-free, open-source Muslim app that starts with intention (*niat*): prayer times and tracking, Quran with tajweed and audio, hadith and dua with sources, Sirah, dhikr, fasting and Ramadan tools, and an AI mentor that cites references.
+**The Muslim app that starts with intention.** Nawaetu (from *nawaitu*, "I intend") is a free, ad-free, open-source app that builds daily worship into a habit that starts with *niat*, with religious content that shows its sources.
 
-- Live app: https://nawaetu.com
-- Chrome extension: https://chromewebstore.google.com/detail/elddliccajcidlimekafehldjjkdjima
-- Licence: AGPLv3 ([LICENSE](https://github.com/hadianr/nawaetu/blob/main/LICENSE))
+[Open nawaetu.com](https://nawaetu.com) · [Chrome extension](https://chromewebstore.google.com/detail/elddliccajcidlimekafehldjjkdjima) · [Source code](https://github.com/hadianr/nawaetu) · [Releases](https://github.com/hadianr/nawaetu/releases)
 
-## Pages
+<p align="center"><img src="https://raw.githubusercontent.com/hadianr/nawaetu/main/public/og-image.png" width="640" alt="Nawaetu: Aplikasi Muslim untuk Ibadah Harian"></p>
 
-| Page | For |
+## Three ideas
+
+| Pillar | In the app |
 | :--- | :--- |
-| [[Getting Started]] | Running Nawaetu locally |
-| [[Project Structure]] | Where code lives and where changes belong |
-| [[Sync and Data]] | Offline storage, guest data and account sync |
-| [[Contributing]] | Commit style, content rules, checks to run |
-| [[Releases]] | How versions are released (web and Android) |
-| [[Content Sources]] | Where religious content comes from |
-| [[FAQ]] | Common questions about the app |
+| **Intention (niat)** | A morning intention and evening reflection, missions, forgiving streaks and seven journey stages |
+| **Knowledge you can check** | Quran, hadith, dua and Sirah with source, attribution and grade, kept exactly as published; an AI assistant designed to cite references |
+| **Everyday worship** | GPS prayer times and reminders, Qibla, Hijri calendar and fasting days, tasbih, Ramadan tools, and udzur mode for haid and nifas |
 
-The repository is the source of truth. These pages summarise and link to it: [README](https://github.com/hadianr/nawaetu/blob/main/README.md) · [README (Bahasa Indonesia)](https://github.com/hadianr/nawaetu/blob/main/README.id.md) · [CONTRIBUTING](https://github.com/hadianr/nawaetu/blob/main/CONTRIBUTING.md).
+## Explore the wiki
+
+**Product**
+- [[About Nawaetu]]: the problem, the solution, what makes it different, milestones
+- [[Features]]: every feature at a glance, with screenshots
+  - [[Intention Journal]] · [[Prayer Tools]] · [[Quran]] · [[Hadith and Dua]] · [[Sirah]]
+  - [[Dhikr and Tasbih]] · [[Fasting, Ramadan and Hijri Calendar]] · [[Udzur Mode]]
+  - [[Tanya Nawaetu (AI Assistant)]] · [[Hasanah, Levels and Stages]] · [[Themes and Accessibility]]
+- [[Platforms]]: web app (PWA), Chrome extension, Android
+- [[Content Sources]]: where religious content comes from
+- [[Privacy and Data]]
+- [[FAQ]] · [[Glossary]]
+
+**Project**
+- [[Business Model]] · [[Roadmap]] · [[Support Nawaetu]] · [[License and Trademark]]
+
+**Developers**
+- [[Getting Started]] · [[Architecture]] · [[Project Structure]] · [[Sync and Data]]
+- [[Contributing]] · [[Releases]]
+
+---
+Free, no ads, open source under AGPLv3. Built by Hadian Rahmat ([@hadianr](https://github.com/hadianr)). The repository is the source of truth; these pages summarise and link to it.
